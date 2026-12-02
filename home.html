@@ -19,15 +19,14 @@
 </script>
 </head>
 <body>
-<div class="demo">Preview site · The shop is a demo · No orders are placed</div>
+<div class="demo">Preview site</div>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="home.html"><b>Florence Prime Meat Market</b><small>5 Jones St · Since 1936</small></a>
-    <nav class="links" aria-label="Main"><a href="home.html" aria-current="page">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html">Shop</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
-    <button class="btn small cartbtn" id="openCart" type="button" aria-label="Open your order">Order <span class="count" id="count">0</span></button>
+    <nav class="links" aria-label="Main"><a href="home.html" aria-current="page">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html">Our Meats</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
     <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Menu"><span></span></button>
   </div>
-  <nav class="wrap mobilenav" id="mobileNav" hidden aria-label="Mobile"><a href="home.html" aria-current="page">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html">Shop</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
+  <nav class="wrap mobilenav" id="mobileNav" hidden aria-label="Mobile"><a href="home.html" aria-current="page">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html">Our Meats</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
 </header>
 <main>
 <section class="pghero big">
@@ -36,7 +35,7 @@
       <div class="kicker">Greenwich Village · Since 1936</div>
       <h1>Florence Prime Meat Market<em>Cut to order on Jones Street</em></h1>
       <p class="lede">A neighborhood butcher where every cut is trimmed and prepared to order, the way it has been since 1936.</p>
-      <div class="actions"><a class="btn" href="shop.html">Order ahead</a><a class="btn ghost" href="story.html">Our story</a></div>
+      <div class="actions"><a class="btn" href="shop.html">See our meats</a><a class="btn ghost" href="story.html">Our story</a></div>
     </div>
     <figure class="pghero-fig"><img src="assets/storefront.webp" width="220" height="275" alt="Watercolor of the Florence Prime Meat Market storefront at 5 Jones Street"></figure>
   </div>
@@ -72,8 +71,8 @@
     <div class="head"><div class="kicker">At Florence</div><h2>Come for the cut</h2></div>
     <div class="tiles">
       <a class="tile" href="newport.html"><img class="tileimg" src="assets/meats.webp" alt=""><div class="kicker">A Florence original</div><h3>The Newport Steak</h3><p>Our house cut from the bottom sirloin, and how to cook it.</p><span class="go">Learn more</span></a>
-      <a class="tile" href="shop.html"><img class="tileimg" src="assets/tools.webp" alt=""><div class="kicker">Order ahead</div><h3>At the counter</h3><p>Pick your cuts and thickness. Ready for pickup or local delivery.</p><span class="go">Start an order</span></a>
-      <a class="tile" href="thanksgiving.html"><img class="tileimg" src="assets/storefront.webp" alt=""><div class="kicker">Holiday table</div><h3>Thanksgiving</h3><p>Fresh turkeys and rib roasts. Reserve by Friday, Nov 20.</p><span class="go">Reserve now</span></a>
+      <a class="tile" href="shop.html"><img class="tileimg" src="assets/tools.webp" alt=""><div class="kicker">Cut to order</div><h3>At the counter</h3><p>Beef, lamb, pork, poultry and house sausage, trimmed the way you want.</p><span class="go">See our meats</span></a>
+      <a class="tile" href="thanksgiving.html"><img class="tileimg" src="assets/storefront.webp" alt=""><div class="kicker">Holiday table</div><h3>Thanksgiving</h3><p>Fresh turkeys, rib roasts and crown roasts. Call the shop to reserve.</p><span class="go">See holiday cuts</span></a>
     </div>
   </div>
 </section>
@@ -92,19 +91,12 @@
 <footer class="sitefoot">
   <div class="wrap cols">
     <div class="stack" style="gap:10px"><div class="fbrand">Florence Prime Meat Market</div><p>5 Jones Street<br>New York, NY 10014</p><p><a href="tel:+12122426531">212-242-6531</a></p></div>
-    <div><h4>Shop</h4><ul><li><a href="shop.html">Order ahead</a></li><li><a href="thanksgiving.html">Thanksgiving</a></li><li><a href="newport.html">Newport Steak</a></li><li><a href="restaurants.html">Restaurants</a></li></ul></div>
+    <div><h4>Explore</h4><ul><li><a href="shop.html">Our meats</a></li><li><a href="thanksgiving.html">Thanksgiving</a></li><li><a href="newport.html">Newport Steak</a></li><li><a href="restaurants.html">Restaurants</a></li></ul></div>
     <div><h4>About</h4><ul><li><a href="story.html">Our Story</a></li><li><a href="visit.html">Visit &amp; Hours</a></li><li><a href="https://www.instagram.com/florenceprimemeat/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
     <div><h4>Hours</h4><p class="fine" style="font-size:15px">Tue to Thu 9am to 6pm<br>Fri 9am to 6:30pm<br>Sat 8am to 5pm<br>Sun &amp; Mon closed<br><em>Sample hours</em></p></div>
   </div>
   <div class="wrap legal"><span>Established 1936 · Greenwich Village</span><span>© Florence Prime Meat Market</span></div>
 </footer>
-<div class="scrim" id="scrim" hidden></div>
-<aside class="drawer" id="drawer" hidden aria-label="Your order" role="dialog" aria-modal="true">
-  <div class="dhead"><h2 id="dTitle">Your order</h2><button class="x" id="closeCart" type="button" aria-label="Close">×</button></div>
-  <div class="dbody" id="dBody"></div>
-  <div class="dfoot" id="dFoot"></div>
-</aside>
-<div class="toast" id="toast" hidden></div>
 
 <script src="assets/site.js"></script>
 </body>

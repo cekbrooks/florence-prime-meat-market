@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Shop · Florence Prime Meat Market</title>
-<meta name="description" content="Order ahead from Florence Prime Meat Market for pickup or local delivery.">
+<title>Our Meats · Florence Prime Meat Market</title>
+<meta name="description" content="Meats cut and trimmed to order at Florence Prime Meat Market, 5 Jones Street.">
 <meta property="og:title" content="Shop · Florence Prime Meat Market">
-<meta property="og:description" content="Order ahead from Florence Prime Meat Market for pickup or local delivery.">
+<meta property="og:description" content="Meats cut and trimmed to order at Florence Prime Meat Market, 5 Jones Street.">
 <meta property="og:image" content="assets/storefront.webp">
 <meta name="theme-color" content="#173f2f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23173f2f'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23f6f0e5'%3EF%3C/text%3E%3C/svg%3E">
@@ -19,23 +19,22 @@
 </script>
 </head>
 <body>
-<div class="demo">Preview site · The shop is a demo · No orders are placed</div>
+<div class="demo">Preview site</div>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="home.html"><b>Florence Prime Meat Market</b><small>5 Jones St · Since 1936</small></a>
-    <nav class="links" aria-label="Main"><a href="home.html">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html" aria-current="page">Shop</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
-    <button class="btn small cartbtn" id="openCart" type="button" aria-label="Open your order">Order <span class="count" id="count">0</span></button>
+    <nav class="links" aria-label="Main"><a href="home.html">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html" aria-current="page">Our Meats</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
     <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Menu"><span></span></button>
   </div>
-  <nav class="wrap mobilenav" id="mobileNav" hidden aria-label="Mobile"><a href="home.html">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html" aria-current="page">Shop</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
+  <nav class="wrap mobilenav" id="mobileNav" hidden aria-label="Mobile"><a href="home.html">Home</a><a href="story.html">Our Story</a><a href="newport.html">Newport Steak</a><a href="shop.html" aria-current="page">Our Meats</a><a href="thanksgiving.html">Thanksgiving</a><a href="restaurants.html">Restaurants</a><a href="visit.html">Visit</a></nav>
 </header>
 <main>
 <section class="pghero strip">
   <div class="wrap pghero-in">
     <div class="pghero-text">
-      <div class="kicker">Order ahead</div>
+      <div class="kicker">Cut to order</div>
       <h1>At the counter</h1>
-      <p class="lede">Pick your cuts and how you want them. We cut everything fresh on the day, then call or text when it is ready.</p>
+      <p class="lede">A selection of what is on the counter. Every cut is trimmed and prepared to order. Call ahead for special cuts.</p>
     </div>
     <figure class="pghero-fig"><img src="assets/tools.webp" width="260" height="104" alt="Watercolor of butcher's knives and tools"></figure>
   </div>
@@ -44,26 +43,18 @@
   <div class="wrap">
     <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
     <div class="grid" id="grid"></div>
-    <p class="weightnote">Everything is priced by weight at the counter. You pay when you pick up, or on delivery, for exactly what was cut.</p>
   </div>
 </section>
 </main>
 <footer class="sitefoot">
   <div class="wrap cols">
     <div class="stack" style="gap:10px"><div class="fbrand">Florence Prime Meat Market</div><p>5 Jones Street<br>New York, NY 10014</p><p><a href="tel:+12122426531">212-242-6531</a></p></div>
-    <div><h4>Shop</h4><ul><li><a href="shop.html">Order ahead</a></li><li><a href="thanksgiving.html">Thanksgiving</a></li><li><a href="newport.html">Newport Steak</a></li><li><a href="restaurants.html">Restaurants</a></li></ul></div>
+    <div><h4>Explore</h4><ul><li><a href="shop.html">Our meats</a></li><li><a href="thanksgiving.html">Thanksgiving</a></li><li><a href="newport.html">Newport Steak</a></li><li><a href="restaurants.html">Restaurants</a></li></ul></div>
     <div><h4>About</h4><ul><li><a href="story.html">Our Story</a></li><li><a href="visit.html">Visit &amp; Hours</a></li><li><a href="https://www.instagram.com/florenceprimemeat/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
     <div><h4>Hours</h4><p class="fine" style="font-size:15px">Tue to Thu 9am to 6pm<br>Fri 9am to 6:30pm<br>Sat 8am to 5pm<br>Sun &amp; Mon closed<br><em>Sample hours</em></p></div>
   </div>
   <div class="wrap legal"><span>Established 1936 · Greenwich Village</span><span>© Florence Prime Meat Market</span></div>
 </footer>
-<div class="scrim" id="scrim" hidden></div>
-<aside class="drawer" id="drawer" hidden aria-label="Your order" role="dialog" aria-modal="true">
-  <div class="dhead"><h2 id="dTitle">Your order</h2><button class="x" id="closeCart" type="button" aria-label="Close">×</button></div>
-  <div class="dbody" id="dBody"></div>
-  <div class="dfoot" id="dFoot"></div>
-</aside>
-<div class="toast" id="toast" hidden></div>
 
 <script src="assets/site.js"></script>
 </body>

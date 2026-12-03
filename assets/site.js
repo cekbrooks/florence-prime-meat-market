@@ -59,12 +59,15 @@ var mb=document.getElementById("menuBtn"),mn=document.getElementById("mobileNav"
 mb.onclick=function(){var o=mn.hidden;mn.hidden=!o;mb.setAttribute("aria-expanded",o);};
 mn.addEventListener("click",function(e){if(e.target.closest("a")){mn.hidden=true;mb.setAttribute("aria-expanded","false");}});
 
-// Trade form (Netlify Forms)
-var tf=document.getElementById("tradeForm");if(tf)tf.addEventListener("submit",function(e){e.preventDefault();var er=document.getElementById("tErr"),f=this;
-  if(!v("tName")||!v("tBiz")||!/.+@.+\..+/.test(v("tEmail"))){er.textContent="Add your name, business and a valid email.";er.hidden=false;return;}
+// Forms (Netlify Forms)
+function hook(id,req,errId,okId){var f=document.getElementById(id);if(!f)return;f.addEventListener("submit",function(e){e.preventDefault();var er=document.getElementById(errId);
+  var miss=req.some(function(r){return !v(r);}), em=f.querySelector("input[type=email]");
+  if(miss||(em&&!/.+@.+\..+/.test(em.value.trim()))){er.textContent="Please fill in the required fields with a valid email.";er.hidden=false;return;}
   er.hidden=true;var btn=f.querySelector("button[type=submit]");btn.disabled=true;
   fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
-  .then(function(r){if(!r.ok)throw 0;f.hidden=true;document.getElementById("tOk").hidden=false;})
-  .catch(function(){btn.disabled=false;er.textContent="Something went wrong. Please call the shop on 212-242-6531.";er.hidden=false;});});
+  .then(function(r){if(!r.ok)throw 0;f.hidden=true;document.getElementById(okId).hidden=false;})
+  .catch(function(){btn.disabled=false;er.textContent="Something went wrong. Please call the shop on 212-242-6531.";er.hidden=false;});});}
+hook("tradeForm",["tName","tBiz","tEmail"],"tErr","tOk");
+hook("contactForm",["cfName","cfEmail","cfMsg"],"cfErr","cfOk");
 
 })();

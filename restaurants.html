@@ -49,21 +49,22 @@
       </div>
     </div>
     <div>
-      <form class="panel" id="tradeForm" novalidate>
+      <form class="panel" id="tradeForm" name="trade-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="trade-inquiry"><p hidden><label>Leave blank <input name="bot-field"></label></p>
         <h3>Open a trade account</h3>
         <div class="row2">
-          <label class="field" for="tName"><span>Your name</span><input id="tName" required autocomplete="name"></label>
-          <label class="field" for="tBiz"><span>Business</span><input id="tBiz" required autocomplete="organization"></label>
+          <label class="field" for="tName"><span>Your name</span><input id="tName" name="name" required autocomplete="name"></label>
+          <label class="field" for="tBiz"><span>Business</span><input id="tBiz" name="business" required autocomplete="organization"></label>
         </div>
         <div class="row2">
-          <label class="field" for="tEmail"><span>Email</span><input id="tEmail" type="email" required autocomplete="email"></label>
-          <label class="field" for="tPhone"><span>Phone</span><input id="tPhone" type="tel" autocomplete="tel"></label>
+          <label class="field" for="tEmail"><span>Email</span><input id="tEmail" name="email" type="email" required autocomplete="email"></label>
+          <label class="field" for="tPhone"><span>Phone</span><input id="tPhone" name="phone" type="tel" autocomplete="tel"></label>
         </div>
-        <label class="field" for="tNeeds"><span>What you need</span><textarea id="tNeeds" placeholder="e.g. 40 Newport steaks at 10 oz, twice a week"></textarea></label>
+        <label class="field" for="tNeeds"><span>What you need</span><textarea id="tNeeds" name="needs" placeholder="e.g. 40 Newport steaks at 10 oz, twice a week"></textarea></label>
         <p class="err" id="tErr" hidden></p>
         <button class="btn" type="submit">Send inquiry</button>
       </form>
-      <div class="okmsg" id="tOk" hidden><h3>Thanks, inquiry received</h3><p>This is a demo, so nothing was sent. On the live site this goes to the shop and Aristeo calls you back.</p></div>
+      <div class="okmsg" id="tOk" hidden><h3>Thanks, inquiry received</h3><p>Thanks for getting in touch. Aristeo will call or email you back shortly.</p></div>
     </div>
   </div>
 </section>

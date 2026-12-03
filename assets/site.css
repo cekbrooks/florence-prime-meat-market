@@ -39,7 +39,7 @@ p{margin:0}
 .demo{background:var(--red);color:var(--onGreen);font:500 14px/1.4 var(--label);letter-spacing:.06em;text-align:center;padding:7px 16px;padding-top:calc(7px + var(--safeT))}
 
 /* Header */
-header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:0;padding-top:var(--safeT);z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:16px;min-height:64px}
 .brand{margin-right:auto;text-decoration:none;display:grid;line-height:1.05}
 .brand b{font:400 22px var(--display);color:var(--green)}
